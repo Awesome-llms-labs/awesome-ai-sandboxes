@@ -141,7 +141,7 @@ Machine-readable: [`data/sandboxes.json`](data/sandboxes.json) — every entry, 
 - [tizkovatereza/awesome-ai-sandboxes](https://github.com/tizkovatereza/awesome-ai-sandboxes) — curated, officially-sourced list (updated Sep 2026)
 - [msyvr/awesome-agent-sandboxes](https://github.com/msyvr/awesome-agent-sandboxes) — sandboxes reference docs
 - [data-advantage/vibereference — code execution sandbox providers](https://github.com/data-advantage/vibereference/blob/HEAD/content/ai-development/code-execution-sandbox-providers.md) (updated Sep 2026)
-- [feder-cr/aihawk — browserbase alternatives](https://github.com/feder-cr/aihawk/blob/HEAD/docs/browserbase-alternatives.md) & [cloud browser infrastructure for AI agents](https://github.com/feder-cr/aihawk/blob/HEAD/docs/cloud-browser-infrastructure-for-ai-agents.md)
+- [oss-invisible/playwright_mcp — browserbase alternatives](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/browserbase-alternatives.md) & [cloud browser infrastructure for AI agents](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/cloud-browser-infrastructure-for-ai-agents.md)
 - [Upstash — AI agent sandbox providers compared (2026)](https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026) — vendor-authored 15-provider comparison; treat cost claims as vendor-framed
 
 ## Contributing
