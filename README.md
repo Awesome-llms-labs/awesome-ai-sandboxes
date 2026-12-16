@@ -58,6 +58,7 @@ Cloud services that give your agent an isolated computer on demand.
 - [Superserve](https://www.superserve.ai) `agent-first` `OSS` — Persistent, secure Firecracker sandboxes: <200ms startup, unlimited sessions, credentials broker, versioned filesystem with snapshot/rollback. Apache-2.0, TS + Python SDKs.
 - [bead](https://bead.run) `agent-first` — Cloud Linux microVMs for AI agents, each with its own kernel: pause/resume keeps memory and running processes, snapshots and forks, authenticated preview URLs, SSH, nested KVM. **E2B-compatible API** (works with the `e2b` SDKs), plus `bead` CLI, HTTP API and an MCP server. Prepaid usage pricing with idle CPU free; $100 trial credit (as of Dec 2026).
 - [OpenAI Code Interpreter / Sandbox Agents](https://platform.openai.com) — Built-in Python code execution for assistants/agents. "Sandbox Agents" (Apr 2026) lets the runtime target third-party sandboxes: Blaxel, Cloudflare, Daytona, E2B, Modal, Runloop, Vercel — a good proxy for the category's center of gravity.
+- [TestMu Embody](https://www.testmuai.com/embody/) `agent-first` — Leases an agent a whole machine over one hosted MCP server: real iPhones and Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops. One machine per lease, wiped on release; billed per minute in credits with a free plan. Docs, skills and CLI are Apache-2.0 ([LambdaTest/embody](https://github.com/LambdaTest/embody)); the service is closed source.
 
 ## Open-Source & Self-Hosted Runtimes
 
