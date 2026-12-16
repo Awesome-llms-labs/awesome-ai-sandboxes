@@ -35,6 +35,7 @@ Cloud services that give your agent an isolated computer on demand.
 - [Together Code Sandbox](https://codesandbox.io) (ex-CodeSandbox) `agent-first` — MicroVM cloud sandboxes with hibernate/resume/fork, VM cloning in <2s ("git branch for VMs"), preview URLs. TypeScript SDK. 🔀 **Acquired by Together AI**; repositioned from browser IDE to agent sandbox infra.
 - [Deno Sandbox](https://deno.com) — Programmatic JS/TS sandbox hosting on Deno Deploy's subhosting API: V8-isolate execution, `@deno/sandbox` TS SDK + `deno-sandbox` Python SDK. ⚠️ Subhosting v1 shut down Jul 20, 2026; v2 API is current.
 - [Sprites](https://sprites.dev) (Fly.io) — Persistent, hardware-isolated Linux computers on Fly.io's Firecracker fleet: live checkpoints (~300ms copy-on-write), dynamic resources to 8 CPU/16GB, per-Sprite HTTPS URLs, L3 egress policies. JS/Go SDKs, CLI, REST. $0.07/CPU-hr.
+- [Sandbox0](https://sandbox0.ai/) `agent-first` — Persistent cloud computers for AI agents with gVisor-isolated sandboxes, a durable writable root filesystem, checkpoints, on-demand compute, APIs, SDKs, and CLI.
 - [Northflank](https://northflank.com) — Full-stack AI infra with microVM sandboxes on Northflank cloud **or your own cloud (BYOC)**: selectable Kata/Firecracker/gVisor isolation, any OCI image, GPU sandboxes (L4/A100/H100), preview environments. TS/Python/REST/CLI. Customers: Sentry, Writer, Weights.
 - [Beam](https://beam.cloud) `agent-first` `OSS` — Open-source GPU sandboxes with checkpoint restore for agents and RL workloads: Docker-in-Docker, durable task queues, per-second billing. AGPL-3.0 ([beam-cloud](https://github.com/beam-cloud)). ~$3.6M seed (Tiger Global, YC).
 - [Freestyle](https://freestyle.sh) `agent-first` — Full Linux VMs for AI agents with sub-600ms provisioning, live fork (clone a running VM without pausing), hibernation (storage-only billing while paused), nested KVM, multi-tenant Git, custom domains. Investors: Floodgate, Y Combinator. Customers: Onlook, Wordware, Rork.
@@ -56,6 +57,7 @@ Cloud services that give your agent an isolated computer on demand.
 - [Qbox](https://qbox.sh) `agent-first` — Self-hostable Firecracker microVM sandbox orchestrator for AI agents: runs on your own Linux hosts, persistent volumes, HTTPS preview port-forwarding, browser sessions over CDP, templates from any OCI image. Free to self-host.
 - [Docker Sandboxes](https://www.docker.com) `agent-first` — MicroVM-based execution environments for AI agents with Docker AI Governance (MCP governance + org policy enforcement). Announced Aug 2026.
 - [Superserve](https://www.superserve.ai) `agent-first` `OSS` — Persistent, secure Firecracker sandboxes: <200ms startup, unlimited sessions, credentials broker, versioned filesystem with snapshot/rollback. Apache-2.0, TS + Python SDKs.
+- [bead](https://bead.run) `agent-first` — Cloud Linux microVMs for AI agents, each with its own kernel: pause/resume keeps memory and running processes, snapshots and forks, authenticated preview URLs, SSH, nested KVM. **E2B-compatible API** (works with the `e2b` SDKs), plus `bead` CLI, HTTP API and an MCP server. Prepaid usage pricing with idle CPU free; $100 trial credit (as of Dec 2026).
 - [OpenAI Code Interpreter / Sandbox Agents](https://platform.openai.com) — Built-in Python code execution for assistants/agents. "Sandbox Agents" (Apr 2026) lets the runtime target third-party sandboxes: Blaxel, Cloudflare, Daytona, E2B, Modal, Runloop, Vercel — a good proxy for the category's center of gravity.
 
 ## Open-Source & Self-Hosted Runtimes
@@ -96,6 +98,7 @@ The building blocks underneath most managed sandboxes — run your own.
 - [Hyperbrowser](https://hyperbrowser.ai) `browser` `agent-first` — Cloud browsers and sandboxes for AI automation: sessions + scraping/crawl APIs. Playwright/Puppeteer/CDP.
 - [Airtop](https://www.airtop.ai) `browser` `agent-first` — Agent Builder: natural-language workflows compiled to deterministic agents on cloud browsers. Authenticated sessions, password vault, residential proxies, CAPTCHA handling, human-in-the-loop Live View, n8n/Zapier/Make/Claude Code/Codex integrations. SOC 2 II + HIPAA. 🔀 Pivoted from Switchboard (remote collaboration, $25M Series A 2022).
 - [BrowserStation](https://github.com/ReinforceNow/browserstation) `browser` `agent-first` `OSS` — OSS K8s-native Browserbase alternative: Chrome sidecars exposing CDP, Ray orchestration. MIT (~166 stars).
+- [Cloudbrowser](https://cloudbrowser.tv/) `browser` `agent-first` — Per vendor, private-preview cloud Chrome for AI agents with isolated persistent sessions, CDP, full-desktop Live View, pause/resume, and forks from paused browsers.
 - [Cloudflare Browser Run](https://developers.cloudflare.com/browser-rendering/) `browser` — Headless Chrome on Cloudflare's network: Puppeteer/Playwright/CDP/Stagehand, REST screenshot/PDF/markdown. Workers pricing.
 - [Bright Data Browser.ai](https://brightdata.com/ai/agent-browser) `browser` — Serverless browsing with built-in unblocking: 155M+ residential IPs, CAPTCHA solving, fingerprinting. Playwright/Puppeteer/Selenium. $9.50/GB + $0.10/hr PAYG.
 - [Lightpanda](https://github.com/lightpanda-io/browser) `browser` `OSS` — Headless browser written from scratch (Zig) for machines, not humans. AGPL-3.0 (~34.4k stars); beta with partial web-API coverage.
@@ -104,6 +107,7 @@ The building blocks underneath most managed sandboxes — run your own.
 
 Not sandboxes per se, but cloud dev environments genuinely positioned for (or widely used by) coding agents.
 
+- [AppWizzy](https://appwizzy.com/) `agent-first` — Cloud dev environments for AI-assisted web apps; dedicated VMs and a hosted [Codex desktop](https://appwizzy.com/documentation/appwizzy-codex-desktop) (per vendor).
 - [GitHub Codespaces](https://github.com/features/codespaces) — Devcontainers-as-VMs used by coding agents (Cursor et al.); free 120 core-hrs/mo.
 - [Coder](https://coder.com) `OSS` — Governed workspaces for human + AI-agent hybrid teams: Agent Boundaries, AI Bridge, Coder Tasks; air-gapped/DoD ready; Terraform-provisioned on customer infra. OSS ([coder/coder](https://github.com/coder/coder)). $90M Series C (KKR, Apr 2026); 300% YoY bookings.
 - [Ona](https://ona.com) (ex-Gitpod) — Pivoted Sep 2025 to an AI agent platform: sandboxed ephemeral remote envs, command deny list, audit logs. 🔀 **Acquired by OpenAI, Jun 2026** (team joined the Codex group). Gitpod Classic PAYG sunset Oct 2025.
@@ -142,8 +146,9 @@ Machine-readable: [`data/sandboxes.json`](data/sandboxes.json) — every entry, 
 - [tizkovatereza/awesome-ai-sandboxes](https://github.com/tizkovatereza/awesome-ai-sandboxes) — curated, officially-sourced list (updated Sep 2026)
 - [msyvr/awesome-agent-sandboxes](https://github.com/msyvr/awesome-agent-sandboxes) — sandboxes reference docs
 - [data-advantage/vibereference — code execution sandbox providers](https://github.com/data-advantage/vibereference/blob/HEAD/content/ai-development/code-execution-sandbox-providers.md) (updated Sep 2026)
-- [feder-cr/aihawk — browserbase alternatives](https://github.com/feder-cr/aihawk/blob/HEAD/docs/browserbase-alternatives.md) & [cloud browser infrastructure for AI agents](https://github.com/feder-cr/aihawk/blob/HEAD/docs/cloud-browser-infrastructure-for-ai-agents.md)
+- [oss-invisible/playwright_mcp — browserbase alternatives](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/browserbase-alternatives.md) & [cloud browser infrastructure for AI agents](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/cloud-browser-infrastructure-for-ai-agents.md)
 - [Upstash — AI agent sandbox providers compared (2026)](https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026) — vendor-authored 15-provider comparison; treat cost claims as vendor-framed
+- [Boxyard](https://boxyard.dev) — directory of cloud sandbox providers for AI agents: published prices, limits, a cost calculator, and side-by-side comparisons
 
 ## Contributing
 
