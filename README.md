@@ -57,6 +57,7 @@ Cloud services that give your agent an isolated computer on demand.
 - [Docker Sandboxes](https://www.docker.com) `agent-first` — MicroVM-based execution environments for AI agents with Docker AI Governance (MCP governance + org policy enforcement). Announced Aug 2026.
 - [Superserve](https://www.superserve.ai) `agent-first` `OSS` — Persistent, secure Firecracker sandboxes: <200ms startup, unlimited sessions, credentials broker, versioned filesystem with snapshot/rollback. Apache-2.0, TS + Python SDKs.
 - [bead](https://bead.run) `agent-first` — Cloud Linux microVMs for AI agents, each with its own kernel: pause/resume keeps memory and running processes, snapshots and forks, authenticated preview URLs, SSH, nested KVM. **E2B-compatible API** (works with the `e2b` SDKs), plus `bead` CLI, HTTP API and an MCP server. Prepaid usage pricing with idle CPU free; $100 trial credit (as of Dec 2026).
+- [briq](https://briq.cloud) `agent-first` `OSS` — Sandboxes and services (Postgres, Redis, any OCI image) on Firecracker microVMs, driven through a remote MCP server, CLI or REST API; per-second billing against a per-agent budget, idle services sleep and wake on next use. Runtime ([briqyard](https://github.com/briq-cloud/briqyard)) is AGPL-3.0; Paris default region plus US East.
 - [OpenAI Code Interpreter / Sandbox Agents](https://platform.openai.com) — Built-in Python code execution for assistants/agents. "Sandbox Agents" (Apr 2026) lets the runtime target third-party sandboxes: Blaxel, Cloudflare, Daytona, E2B, Modal, Runloop, Vercel — a good proxy for the category's center of gravity.
 
 ## Open-Source & Self-Hosted Runtimes
@@ -82,6 +83,7 @@ The building blocks underneath most managed sandboxes — run your own.
 | [h5i](https://github.com/topics/agent-sandbox) | community | Git worktrees (file/branch/port isolation) | Apache-2.0 | Rust CLI running multiple coding agents in sealed git-worktree sandboxes |
 | [bashkit4j](https://github.com/tersePrompts/bashkit4j) | tersePrompts | In-process interpreter (no syscalls) | MIT | In-JVM bash sandbox for AI agents: 160+ commands in Rust, in-memory VFS, network denied by default, zero infra |
 | [ComputeSDK](https://www.computesdk.com) | ComputeSDK | Provider-agnostic | — | One API over 30+ sandbox providers + a public TTI benchmark leaderboard — a router/benchmark layer, not a runtime |
+| [briqyard](https://github.com/briq-cloud/briqyard) | briq | Firecracker microVMs | AGPL-3.0 | Runtime behind briq: OCI images, durable disks, snapshots and forks, sleep/wake |
 
 > Community rows (AgentBox, h5i) are tracked via the [agent-sandbox topic](https://github.com/topics/agent-sandbox) — star the repos that look alive before depending on them.
 
