@@ -420,6 +420,16 @@
     "url": "https://github.com/ioi/isolate"
   },
   {
+    "agent_first": true,
+    "category": "oss",
+    "description": "Local CLI for Claude Code, Codex and OpenCode. Agents edit a private Git copy and return commits for review.",
+    "isolation": "Microsandbox microVMs",
+    "name": "LibreSBX",
+    "oss": true,
+    "status": "active",
+    "url": "https://github.com/lirazsiri/libresbx"
+  },
+  {
     "agent_first": false,
     "category": "oss",
     "description": "Programmable microVMs, local-first; Rust/Python/TS/Go SDKs and CLI.",
