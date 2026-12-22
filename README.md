@@ -73,6 +73,7 @@ The building blocks underneath most managed sandboxes — run your own.
 | [bubblewrap](https://github.com/containers/bubblewrap) | containers org | User namespaces + seccomp | LGPL-2.1 | Flatpak heritage; common in OSS agent harnesses |
 | [isolate](https://github.com/ioi/isolate) | IOI | Namespaces + cgroups + seccomp | GPL-2.0 | Competitive-programming judge standard |
 | [microsandbox](https://microsandbox.dev) | microsandbox | libkrun microVMs (KVM/Hypervisor.framework/WSL2) | Apache-2.0 | Programmable microVMs, local-first; managed cloud in private beta |
+| [LibreSBX](https://github.com/lirazsiri/libresbx) | Liraz Siri | Microsandbox microVMs | GPL-3.0-or-later | Local CLI for Claude Code, Codex and OpenCode. Agents edit a private Git copy and return commits for review |
 | [OpenSandbox](https://open-sandbox.ai) | Alibaba | Docker/Kubernetes runtimes | Apache-2.0 | Production-grade runtime for coding agents, GUI agents, eval, RL training |
 | [SmolVM](https://celesto.ai) | Celesto AI | QEMU or Firecracker | OSS | Ubuntu/Windows guests, snapshots, Python SDK + CLI |
 | [Minimal](https://minimal.dev) | minimal | libkrun microVM (macOS); user namespaces (Linux) | Apache-2.0 | CLI for sandboxed dev envs + coding agents; MCP server, GitHub Action |
