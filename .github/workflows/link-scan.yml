@@ -1,0 +1,63 @@
+name: link-scan
+
+# Weekly full scan of every link. Instead of failing PRs, it keeps a single
+# "Dead links report" issue open while anything is broken, and closes it when
+# everything passes.
+on:
+  schedule:
+    - cron: "0 7 * * 1"  # Mondays 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: link-scan
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    name: Weekly link scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check all links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          args: --config .lychee.toml --no-progress './**/*.md'
+          output: lychee/out.md
+          fail: false
+      - name: Open, update, or close the dead-links issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          TITLE="Dead links report (weekly link scan)"
+          NUM=$(gh issue list --state open --limit 200 --json number,title \
+            -q ".[] | select(.title==\"$TITLE\") | .number" | head -n1)
+          if [ "$EXIT_CODE" = "0" ]; then
+            echo "All links passed."
+            if [ -n "$NUM" ]; then
+              gh issue close "$NUM" --comment "All links passed in $RUN_URL, closing."
+            fi
+            exit 0
+          fi
+          {
+            echo "The weekly link scan found links that failed (lychee exit code $EXIT_CODE)."
+            echo "PRs are not blocked by these. Fix or replace the entries below, or add a lychee exclude for sites that block bots."
+            echo
+            echo "Last run: $RUN_URL"
+            echo
+            if [ -f lychee/out.md ]; then head -c 60000 lychee/out.md; else echo "(no lychee report was written; see the run log)"; fi
+          } > body.md
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" --body-file body.md
+            echo "Updated issue #$NUM"
+          else
+            gh issue create --title "$TITLE" --body-file body.md
+          fi
