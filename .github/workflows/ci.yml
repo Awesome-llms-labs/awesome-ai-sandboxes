@@ -4,20 +4,37 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: '0 7 1 * *'
 
 jobs:
   links:
     name: Link check
+    # PRs check only links they add or change. Dead links already on main are
+    # reported by the weekly link-scan workflow (one issue) instead of failing
+    # unrelated PRs.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check links
+        with:
+          fetch-depth: 2
+      - name: Collect links added or changed in this PR
+        id: urls
+        run: |
+          git diff --unified=0 HEAD^1 HEAD -- . ':(exclude).github' \
+            | grep '^+' | grep -v '^+++' \
+            | grep -oE 'https?://[^][[:space:]<>"`(){}|\\^]+' \
+            | sed -E 's/[.,;:!?*_]+$//' | sort -u > added-links.txt || true
+          echo "count=$(wc -l < added-links.txt)" >> "$GITHUB_OUTPUT"
+          echo "Links added or changed in this PR:"
+          cat added-links.txt
+      - name: Check added links
+        if: steps.urls.outputs.count != '0'
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config .lychee.toml --no-progress './**/*.md'
+          token: ${{ secrets.GITHUB_TOKEN }}
+          args: --config .lychee.toml --no-progress added-links.txt
           fail: true
+          failIfEmpty: false
 
   data:
     name: Validate data file
