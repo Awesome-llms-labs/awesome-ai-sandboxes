@@ -66,6 +66,7 @@ The building blocks underneath most managed sandboxes — run your own.
 
 | Runtime | Maintainer | Isolation | License | Notes |
 |---|---|---|---|---|
+| [BoxLite](https://boxlite.ai/oss) | Polygala, Inc. | MicroVMs | Apache-2.0 | Embed isolated code execution in an agent application on your own hardware. |
 | [Firecracker](https://github.com/firecracker-microvm/firecracker) | AWS | KVM microVMs (~150ms boot) | Apache-2.0 | Purpose-built for serverless; powers E2B, Vercel Sandbox, Sprites, most startups |
 | [gVisor](https://github.com/google/gvisor) | Google | User-space application kernel + seccomp | Apache-2.0 | Powers Modal, Beam, Northflank option |
 | [Kata Containers](https://github.com/kata-containers) | OpenInfra Foundation | Lightweight VMs, OCI-compatible | Apache-2.0 | QEMU/Cloud Hypervisor/Firecracker backends; powers Northflank, Daytona VM classes |
