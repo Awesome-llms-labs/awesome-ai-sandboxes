@@ -100,6 +100,16 @@
     "url": "https://deno.com"
   },
   {
+    "agent_first": false,
+    "category": "managed",
+    "description": "Isolated Linux microVMs for running code, tests and agents on x86-64 or ARM64; Docker support, custom images, file snapshots; Node.js SDK in beta.",
+    "isolation": "microVMs",
+    "name": "Depot Sandboxes",
+    "oss": false,
+    "status": "active",
+    "url": "https://depot.dev/docs/sandboxes/overview"
+  },
+  {
     "agent_first": true,
     "category": "managed",
     "description": "Persistent, hardware-isolated Linux computers for agents on Fly.io's Firecracker fleet; live checkpoints.",
