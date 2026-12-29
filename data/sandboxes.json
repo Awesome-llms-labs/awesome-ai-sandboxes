@@ -30,6 +30,16 @@
     "url": "https://createos.sh/products/sandbox"
   },
   {
+    "agent_first": true,
+    "category": "managed",
+    "description": "Full Linux KVM VMs for AI agents, hosted in the EU. Per vendor, pause keeps memory and disk, and a running VM can be forked live. TypeScript SDK, HTTP API and CLI.",
+    "isolation": "KVM virtual machines",
+    "name": "Cubicle",
+    "oss": false,
+    "status": "active",
+    "url": "https://cubicle.sh"
+  },
+  {
     "agent_first": false,
     "category": "managed",
     "description": "Serverless cloud for AI workloads; sandboxes give agents isolated code execution alongside GPU autoscaling.",
