@@ -20,10 +20,17 @@ jobs:
       - name: Collect links added or changed in this PR
         id: urls
         run: |
+          URL_RE='https?://[^][[:space:]<>"`(){}|\\^]+'
           git diff --unified=0 HEAD^1 HEAD -- . ':(exclude).github' \
             | grep '^+' | grep -v '^+++' \
-            | grep -oE 'https?://[^][[:space:]<>"`(){}|\\^]+' \
-            | sed -E 's/[.,;:!?*_]+$//' | sort -u > added-links.txt || true
+            | grep -oE "$URL_RE" \
+            | sed -E 's/[.,;:!?*_]+$//' | sort -u > changed-line-links.txt || true
+          # Links already present anywhere on the base branch are not new, even
+          # if their line moved or was reformatted (e.g. data/sandboxes.json
+          # being re-indented). Only genuinely new links are checked.
+          git grep -hoE "$URL_RE" HEAD^1 -- . ':(exclude).github' \
+            | sed -E 's/[.,;:!?*_]+$//' | sort -u > base-links.txt || true
+          comm -23 changed-line-links.txt base-links.txt > added-links.txt
           echo "count=$(wc -l < added-links.txt)" >> "$GITHUB_OUTPUT"
           echo "Links added or changed in this PR:"
           cat added-links.txt
