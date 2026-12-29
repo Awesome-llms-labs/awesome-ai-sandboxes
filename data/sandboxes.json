@@ -132,6 +132,16 @@
   {
     "agent_first": true,
     "category": "managed",
+    "description": "EU Linux VMs for coding agents with Python and TypeScript clients and file retention after stop.",
+    "isolation": "Linux VM",
+    "name": "Eurobase",
+    "oss": false,
+    "status": "active",
+    "url": "https://eurobase.dev/docs/sandboxes"
+  },
+  {
+    "agent_first": true,
+    "category": "managed",
     "description": "Full Linux VMs for AI agents: live fork, hibernation with memory preserved, nested KVM, custom domains.",
     "isolation": "Full Linux VMs (KVM)",
     "name": "Freestyle",
