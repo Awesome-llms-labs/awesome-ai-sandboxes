@@ -151,6 +151,7 @@ Machine-readable: [`data/sandboxes.json`](data/sandboxes.json) — every entry, 
 - [oss-invisible/playwright_mcp — browserbase alternatives](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/browserbase-alternatives.md) & [cloud browser infrastructure for AI agents](https://github.com/oss-invisible/playwright_mcp/blob/HEAD/docs/cloud-browser-infrastructure-for-ai-agents.md)
 - [Upstash — AI agent sandbox providers compared (2026)](https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026) — vendor-authored 15-provider comparison; treat cost claims as vendor-framed
 - [Boxyard](https://boxyard.dev) — directory of cloud sandbox providers for AI agents: published prices, limits, a cost calculator, and side-by-side comparisons
+- [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) — independent cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, ranked by cost per completed agent task ([open-source harness](https://github.com/Dedicat-Cloud/yet-another-ai-sandbox-benchmark))
 
 ## Contributing
 
