@@ -70,6 +70,7 @@ The building blocks underneath most managed sandboxes — run your own.
 | [Firecracker](https://github.com/firecracker-microvm/firecracker) | AWS | KVM microVMs (~150ms boot) | Apache-2.0 | Purpose-built for serverless; powers E2B, Vercel Sandbox, Sprites, most startups |
 | [gVisor](https://github.com/google/gvisor) | Google | User-space application kernel + seccomp | Apache-2.0 | Powers Modal, Beam, Northflank option |
 | [Kata Containers](https://github.com/kata-containers) | OpenInfra Foundation | Lightweight VMs, OCI-compatible | Apache-2.0 | QEMU/Cloud Hypervisor/Firecracker backends; powers Northflank, Daytona VM classes |
+| [Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox) | Kuasar Sandbox | Cloud Hypervisor/KVM microVMs | Apache-2.0 | E2B-compatible API, stateful pause/resume, on-demand checkpoint loading |
 | [nsjail](https://github.com/google/nsjail) | Google | Namespaces + seccomp-bpf, zero caps | Apache-2.0 | Lighter than full VMs; powers Baponi |
 | [bubblewrap](https://github.com/containers/bubblewrap) | containers org | User namespaces + seccomp | LGPL-2.1 | Flatpak heritage; common in OSS agent harnesses |
 | [isolate](https://github.com/ioi/isolate) | IOI | Namespaces + cgroups + seccomp | GPL-2.0 | Competitive-programming judge standard |
