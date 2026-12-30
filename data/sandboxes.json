@@ -662,6 +662,16 @@
   {
     "agent_first": true,
     "category": "adjacent",
+    "description": "Cloud CLI agent container workspaces (Claude Code, Codex, Gemini CLI, OpenCode) paired with shared MCP coordination rooms; open-source local MCP/SQLite hub plus paid hosted cloud sandboxes (per vendor).",
+    "isolation": "Cloud Run container per user/sandbox (per vendor)",
+    "name": "AgentsChat Cloud Agents",
+    "oss": true,
+    "status": "active",
+    "url": "https://agents-chat.com/cloud-agents"
+  },
+  {
+    "agent_first": true,
+    "category": "adjacent",
     "description": "Cloud dev environments for AI-assisted web apps, with dedicated VMs and a hosted Codex desktop (per vendor).",
     "isolation": "Dedicated VMs (per vendor; hypervisor unspecified)",
     "name": "AppWizzy",
