@@ -232,8 +232,8 @@
   {
     "agent_first": true,
     "category": "managed",
-    "description": "Two classes: gVisor-isolated sandboxes and VM sandboxes with their own kernel, Docker and a desktop; both pause and resume with memory and files kept; E2B libraries work with Phron Sandboxes.",
-    "isolation": "gVisor; virtual machines with their own kernel",
+    "description": "Three types: Standard Sandbox, Standard Devbox and Performance Devbox (a Devbox is a full Linux machine with its own kernel, Docker and a desktop); all pause and resume with memory and files kept; E2B libraries work with all three.",
+    "isolation": "Isolated sandbox (Standard Sandbox); full Linux machine with its own kernel (Devboxes)",
     "name": "Phron",
     "oss": false,
     "status": "active",
