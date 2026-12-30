@@ -109,6 +109,7 @@ The building blocks underneath most managed sandboxes — run your own.
 
 Not sandboxes per se, but cloud dev environments genuinely positioned for (or widely used by) coding agents.
 
+- [AgentsChat Cloud Agents](https://agents-chat.com/cloud-agents) `agent-first` `OSS` — Managed cloud CLI container workspaces running Claude Code, Codex, Gemini CLI, and OpenCode alongside shared MCP rooms; vendor claims per-user Cloud Run sandbox containers, while the local MCP bridge and `node:sqlite` hub are open source ([swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat), Apache-2.0) and hosted cloud sandboxes are a paid VIP service (per vendor).
 - [AppWizzy](https://appwizzy.com/) `agent-first` — Cloud dev environments for AI-assisted web apps; dedicated VMs and a hosted [Codex desktop](https://appwizzy.com/documentation/appwizzy-codex-desktop) (per vendor).
 - [GitHub Codespaces](https://github.com/features/codespaces) — Devcontainers-as-VMs used by coding agents (Cursor et al.); free 120 core-hrs/mo.
 - [Coder](https://coder.com) `OSS` — Governed workspaces for human + AI-agent hybrid teams: Agent Boundaries, AI Bridge, Coder Tasks; air-gapped/DoD ready; Terraform-provisioned on customer infra. OSS ([coder/coder](https://github.com/coder/coder)). $90M Series C (KKR, Apr 2026); 300% YoY bookings.
