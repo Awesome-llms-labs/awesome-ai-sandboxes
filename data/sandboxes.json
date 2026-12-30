@@ -390,6 +390,16 @@
     "url": "https://github.com/kata-containers"
   },
   {
+    "agent_first": true,
+    "category": "oss",
+    "description": "Self-hosted microVM sandboxes for AI agents with an E2B-compatible API, stateful pause/resume and on-demand checkpoint loading.",
+    "isolation": "Cloud Hypervisor/KVM microVMs",
+    "name": "Kuasar Sandbox",
+    "oss": true,
+    "status": "active",
+    "url": "https://github.com/kuasar-sandbox/kuasar-sandbox"
+  },
+  {
     "agent_first": false,
     "category": "oss",
     "description": "Namespace/seccomp sandboxing for untrusted processes; lighter than full VMs, powers Baponi.",
