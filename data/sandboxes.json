@@ -332,6 +332,16 @@
   {
     "agent_first": true,
     "category": "managed",
+    "description": "Sandboxes and services (Postgres, Redis, any OCI image) on Firecracker microVMs via MCP, CLI or REST; per-second billing, idle services sleep.",
+    "isolation": "Firecracker microVMs",
+    "name": "briq",
+    "oss": true,
+    "status": "active",
+    "url": "https://briq.cloud"
+  },
+  {
+    "agent_first": true,
+    "category": "managed",
     "description": "Built-in Python code execution for agents; Sandbox Agents targets third-party sandboxes (E2B, Modal, Daytona, etc.).",
     "isolation": "Bundled; third-party via providers",
     "name": "OpenAI Code Interpreter / Sandbox Agents",
@@ -518,6 +528,16 @@
     "oss": true,
     "status": "active",
     "url": "https://github.com/tersePrompts/bashkit4j"
+  },
+  {
+    "agent_first": true,
+    "category": "oss",
+    "description": "Runtime behind briq: OCI images in Firecracker microVMs with durable disks, snapshots and forks, sleep/wake.",
+    "isolation": "Firecracker microVMs",
+    "name": "briqyard",
+    "oss": true,
+    "status": "active",
+    "url": "https://github.com/briq-cloud/briqyard"
   },
   {
     "agent_first": true,
