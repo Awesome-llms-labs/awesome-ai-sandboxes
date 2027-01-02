@@ -42,6 +42,16 @@
   {
     "agent_first": true,
     "category": "managed",
+    "description": "Hosted sandboxes for AI agents on Firecracker microVMs or Docker containers; snapshots and forks, outbound network allowlist, spending cap per sandbox.",
+    "isolation": "Firecracker microVMs or Docker containers",
+    "name": "Tangle Sandbox",
+    "oss": false,
+    "status": "active",
+    "url": "https://tangle.tools/sandbox/"
+  },
+  {
+    "agent_first": true,
+    "category": "managed",
     "description": "Firecracker microVMs for running untrusted/AI-generated code, native to Vercel; persistent sandboxes, snapshots, preview URLs.",
     "isolation": "Firecracker microVMs",
     "name": "Vercel Sandbox",
