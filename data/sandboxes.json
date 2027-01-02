@@ -2,6 +2,16 @@
   {
     "agent_first": true,
     "category": "managed",
+    "description": "KVM microVM sandboxes for AI agents, compatible with the E2B SDK.",
+    "isolation": "KVM microVM",
+    "name": "Anona Compute",
+    "oss": false,
+    "status": "active",
+    "url": "https://anonalabs.com/compute"
+  },
+  {
+    "agent_first": true,
+    "category": "managed",
     "description": "Cloud sandboxes for AI agents on Firecracker microVMs; code-interpreter SDK, custom templates, desktop sandboxes, 24h sessions.",
     "isolation": "Firecracker microVMs",
     "name": "E2B",
